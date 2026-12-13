@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Pan & Scan for Web Video",
+  "version": "1.2.0",
+  "description": "Independent horizontal and vertical video stretch, crunch, zoom, and pan for HTML5 web videos using Numpad shortcuts.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "all_frames": true,
+      "run_at": "document_start"
+    }
+  ]
+}
