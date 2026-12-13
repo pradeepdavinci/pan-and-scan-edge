@@ -25,3 +25,24 @@ A lightweight Microsoft Edge extension that brings Media Player Classic–style 
 | Action | Shortcut |
 | :--- | :--- |
 | Adjust Width & Height | `Alt` + `Shift` + `Arrow Keys` |
+| Zoom In / Zoom Out | `Alt` + `Shift` + `=` / `-` |
+| Pan / Move Video | `Ctrl` + `Shift` + `Arrow Keys` |
+| Reset Position Only | `Ctrl` + `Shift` + `0` |
+| Reset All to 100% | `Alt` + `Shift` + `0` |
+
+## Installation
+
+### From Microsoft Edge Add-ons
+Install directly from the Microsoft Edge Add-ons store *(add your store link here)*.
+
+### Manual Installation (GitHub Releases)
+1. Download the latest `.zip` file from the **Releases** section and extract it.
+2. Open `edge://extensions` in Microsoft Edge.
+3. Enable **Developer mode** in the left sidebar.
+4. Click **Load unpacked** and select the extracted folder.
+
+## Changelog
+
+### v1.2.0
+- Added compact/laptop keyboard shortcuts (`Alt+Shift` / `Ctrl+Shift` + Arrows) alongside Numpad controls.
+- Fixed fullscreen video shrinking/offset glitch on hardware-accelerated video layers.
